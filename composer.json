@@ -25,7 +25,7 @@
         "struktal/struktal-translator": "^2.0.0",
         "struktal/struktal-job-executor": "^1.0.0",
 
-        "eftec/bladeone": "^4.19.0",
+        "eftec/bladeone": "^4.19.0 || ^5.0",
         "struktal/struktal-curl": "^1.2.0",
         "struktal/struktal-phpmailer-wrapper": "^1.0.0",
         "struktal/struktal-infomessages": "^1.0.0",
